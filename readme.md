@@ -51,3 +51,16 @@ Raw and processed CSV datasets are excluded
 from this repository.
 
 Download them from the original Kaggle source.
+
+## Screenshot of the powerbi dashboard
+
+Overview- Page 1
+<img width="1521" height="836" alt="overview_page" src="https://github.com/user-attachments/assets/be5b2563-8eef-4b03-bf2a-178212162506" />
+
+Product Performance- Page 2
+
+<img width="1520" height="830" alt="product_performance_page" src="https://github.com/user-attachments/assets/cfedf38e-7889-47fb-bfe3-1ee9c77ac40c" />
+
+Customer Analytics- Page 3
+
+<img width="1517" height="832" alt="customer_analytics_page" src="https://github.com/user-attachments/assets/e7ef66e9-6bbf-4a58-bf8c-1208d667c24a" />
